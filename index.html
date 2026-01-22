@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Para Helena</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background-color: #0f0f0f;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, Helvetica, sans-serif;
+        color: white;
+    }
+
+    .container {
+        text-align: center;
+    }
+
+    .rosa {
+        width: 120px;
+        margin-bottom: 20px;
+        cursor: pointer;
+    }
+
+    .texto {
+        opacity: 1;
+        animation: fade 1.5s forwards;
+        animation-delay: 2.8s;
+    }
+
+    .nome {
+        font-size: 32px;
+        margin-bottom: 8px;
+        letter-spacing: 2px;
+    }
+
+    .mensagem {
+        margin-top: 20px;
+        font-size: 22px;
+        color: hsl(330, 100%, 65%);
+        opacity: 0;
+        transition: opacity 0.6s ease;
+    }
+
+    .mensagem.mostrar {
+        opacity: 1;
+    }
+
+    @keyframes aparecer {
+        to { opacity: 1; }
+    }
+
+    @keyframes fade {
+        to { opacity: 1; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Chupeta pixelada -->
+<svg class="rosa" viewBox="0 0 16 20" xmlns="http://www.w3.org/2000/svg" onclick="mostrarMensagem()">
+
+    <!-- Bico -->
+    <rect x="6" y="2" width="4" height="4" fill="#ff6fae"
+        style="opacity:0; animation: aparecer 0.3s forwards; animation-delay:0.1s"/>
+    <rect x="5" y="3" width="6" height="4" fill="#ff8fc4"
+        style="opacity:0; animation: aparecer 0.3s forwards; animation-delay:0.2s"/>
+
+    <!-- Corpo -->
+    <rect x="4" y="6" width="8" height="4" fill="#ff9fd1"
+        style="opacity:0; animation: aparecer 0.3s forwards; animation-delay:0.3s"/>
+    <rect x="3" y="7" width="10" height="4" fill="#ffb3dc"
+        style="opacity:0; animation: aparecer 0.3s forwards; animation-delay:0.4s"/>
+
+    <!-- Argola -->
+    <rect x="6" y="11" width="4" height="2" fill="#ff6fae"
+        style="opacity:0; animation: aparecer 0.3s forwards; animation-delay:0.5s"/>
+    <rect x="5" y="12" width="6" height="2" fill="#ff4f9a"
+        style="opacity:0; animation: aparecer 0.3s forwards; animation-delay:0.6s"/>
+
+</svg>
+
+<div class="texto">
+    <div class="nome">Helena</div>
+</div>
+
+<div id="mensagem" class="mensagem">
+    abril 2026 💕
+</div>
+
+</div>
+
+<script>
+function mostrarMensagem() {
+    document.getElementById("mensagem").classList.add("mostrar");
+}
+</script>
+
+</body>
+</html>
